@@ -1,14 +1,21 @@
-# Result_management
-ATI Result Management System is a secure web-based app for managing student results at ATI. It supports admin login, student record updates, semester-wise result uploads, and printable reports. Built with PHP, MySQL, HTML/CSS
-📘 ATI Result Management System
+🔍 Key Features
+- Secure login system for admin  
+- Add, view, update, and delete student and staff records  
+- Manage personal, academic, and contact details  
+- Responsive user interface  
+- Role-based access (optional future upgrade)
 
-The ATI Result Management System is a secure web-based application developed to modernize and streamline the examination result process at the Advanced Technological Institute (ATI). It eliminates the inefficiencies of manual entry and spreadsheet-based workflows by offering a reliable, user-friendly digital solution.
+💡 Purpose  
+To replace traditional paper or spreadsheet-based record-keeping with a centralized digital system that improves accuracy, accessibility, and efficiency.
 
-🔐 Core Features
-The system allows administrators to log in securely and manage student records with ease—adding, updating, or deleting profiles as needed. It supports semester-wise result uploads, filtering by department, course, or registration number, and generates printable result reports, ensuring convenient access for both faculty and students.
+🛠 Technologies Used
+- Frontend: HTML, CSS, JavaScript  
+- Backend: PHP  
+- Database: MySQL  
+- Local Server: XAMPP / Apache
 
-🌐 Technology Stack
-Built with a responsive interface using HTML, CSS, and JavaScript, the platform ensures smooth usability across devices. The backend leverages PHP for server-side processing and MySQL as the database, hosted locally via XAMPP/Apache.
-
-🎯 Purpose
-Designed to reduce human error, improve data accessibility, and streamline academic workflows, this system empowers ATI to manage results with accuracy, speed, and transparency.
+📦 How to Use
+1. Clone the repository  
+2. Import the SQL file into your database  
+3. Configure config.php with DB credentials  
+4. Run the project on your localhost
